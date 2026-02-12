@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>RP Nail Art Studio - Coming Soon</title>
+  <link rel="stylesheet" type="text/css" href="rpcountdown.css">
+
+</head>
+<body>
+
+<div class="name">
+    <h1>💅 RP Nail Art Studio</h1>
+    <p class="text">Where nails become art ✨</p>
+
+    <h3>Website Coming Soon</h3>
+
+    <div class="countdown">
+        <div class="box"><div id="days" class="number"></div><div class="label">Days</div></div>
+        <div class="box"><div id="hours" class="number"></div><div class="label">Hours</div></div>
+        <div class="box"><div id="minutes" class="number"></div><div class="label">Minutes</div></div>
+        <div class="box"><div id="seconds" class="number"></div><div class="label">Seconds</div></div>
+    </div>
+
+    <div class="insta">
+        Follow us 💖 <a href="https://www.bing.com/ck/a?!&&p=035ef5702c0f2b528ca623513818ff2eb5adbe72ff96f25f6de053f033042394JmltdHM9MTc3MDY4MTYwMA&ptn=3&ver=2&hsh=4&fclid=17ca9796-32ab-6723-230e-825e33536667&psq=__rp_nails3++instagram&u=a1aHR0cHM6Ly93d3cuaW5zdGFncmFtLmNvbS9yZWVsL0RKN0EwSEJvblRfLw">__rp_nails3 </a>
+    </div>
+
+    <footer>
+        Glam nails. Luxury vibes.
+    </footer>
+</div>
+<script>
+var lastdate = new Date("March 1, 2026 15:15:15").getTime();
+
+var x = setInterval(function() {
+
+    var now = new Date().getTime();
+    var distance = lastdate - now;
+
+    var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+    var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+    var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+    document.getElementById("days").innerHTML = days;
+    document.getElementById("hours").innerHTML = hours;
+    document.getElementById("minutes").innerHTML = minutes;
+    document.getElementById("seconds").innerHTML = seconds;
+
+    if (distance < 0) {
+        clearInterval(x);
+        document.getElementById("days").innerHTML = "0";
+        document.getElementById("hours").innerHTML = "0";
+        document.getElementById("minutes").innerHTML = "0";
+        document.getElementById("seconds").innerHTML = "0";
+    }
+
+}, 1000);
+</script>
+
+
+
+</body>
+</html>
